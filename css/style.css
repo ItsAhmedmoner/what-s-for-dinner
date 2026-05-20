@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+.nav-icon {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(253, 64, 43);
+    align-items: center;
+    width: 55px;
+    height: 55px;
+
+    padding-right: 20px;
+
+    padding-left: 20px;
+    border-radius: 50%;
+    box-shadow: 0px 1px 5px black;
+}
+
+.head-icon img {
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid salmon;
+}
+
+.head-icon i:hover {
+    color: rgba(253, 64, 43) !important;
+    transition: all .1s;
+}
+
+section {
+    background-color: beige;
+}
+
+.meal-img img {
+    background-image: url("/images/avatar-4.jpg");
+    background-size: cover;
+    background-position: center;
+
+    height: 400px;
+    color: white;
+
+    padding: 30px;
+}
+
+.box-top {
+
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    border-radius: 20px;
+}
+
+
+.box-bottom {
+
+    position: absolute;
+    bottom: 30px;
+    
+    border-radius: 20px;
+}
+
+
+
+.right-side-icon {
+    display: flex;
+    justify-content: center;
+    background-color:rgba(255, 237, 212);
+    align-items: center;
+    width: 45px;
+    height: 45px;
+
+    padding-right: 20px;
+
+    padding-left: 20px;
+    border-radius: 30%;
+   
+}
+.right-side-span span{
+    font-size: 12px;
+}
+
+
+.blue{
+    background-color: rgba(219, 234, 254);
+    color: rgba(20, 71, 232);
+}
+
+.green{
+    background-color: rgba(219, 252, 231);
+    color: rgba(0, 130, 111);
+}
+
+
+.nav-tabs .nav-link {
+    color: rgba(106, 114, 130);
+    transition: 0.3s;
+}
+
+.nav-tabs .nav-link i {
+    transition: 0.3s;
+}
+
+
+.nav-tabs .nav-link.active {
+    color:  rgba(253, 64, 43);
+}
+
+.nav-tabs .nav-link.active i {
+    color:  rgba(253, 64, 43) !important;
+}
+
+
+
+
+
+.ingredients{
+    background-color:beige;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.instructions-list {
+    list-style: none;
+    counter-reset: item;
+    padding-left: 0;
+    
+    
+}
+
+.instructions-list li {
+    counter-increment: item;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.instructions-list li::before {
+    content: counter(item);
+    width: 45px;
+    height:45px;
+    background-color: #ff5a1f;
+    color: white;
+    border-radius: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+
+
+
+.nutrition{
+    background-color: rgba(249, 250, 251);
+}
+
+
+
+.nutrition-icon {
+    display: flex;
+    justify-content: center;
+    
+    align-items: center;
+    width: 45px;
+    height: 45px;
+
+    padding-right: 20px;
+
+    padding-left: 20px;
+    border-radius: 30%;
+   
+}
+
+
+
+.right-side::-webkit-scrollbar {
+    width: 10px;
+}
+
+.right-side::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.right-side::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+
+
+
+
+
+.chef-tips-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chef-tip-item{
+    background-color: #fdf8ee;
+    border-left: 5px solid #ff7a00;
+    border-radius: 18px;
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.chef-tip-item i{
+    color: #ff7a00;
+    font-size: 22px;
+}
+
+.chef-tip-item p{
+    margin: 0;
+    font-size: 20px;
+}
+
+
+.randomize-btn{
+    background: linear-gradient(to right , rgba(251, 45, 54) ,rgba(255, 104, 0) );
+    color: white;
+
+    transition: all .3s;
+}
+
+
+
+.randomize-btn:hover{
+ transform: scale(1.05);
+    opacity: .9;
+   color: white;
+    
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
